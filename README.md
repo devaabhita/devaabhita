@@ -9,24 +9,15 @@ I'm an IT enthusiast with a strong interest in **programming, networking, web de
 ---
 ### Skils
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=golang,c,cpp,php,css,js" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,laravel,nodejs,tailwind,postgres,git" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=docker,vscode,kali,ai,figma" />
-  </a>
-</p>
+[![My Skills](https://skillicons.dev/icons?i=golang,c,cpp,php,css,js,html,laravel,nodejs,tailwind,postgres,git,docker,vscode,kali,ai,figma&theme=dark)](https://skillicons.dev)
+
 ---
 
-##### Find Me 
 ##### Find Me
+<a href="https://instagram.com/ankdevv">
+  <img src="https://skillicons.dev/icons?i=instagram&theme=light" width="35">
+</a>
 
-[![Instagram](https://skillicons.dev/icons?i=instagram&theme=light)](https://instagram.com/ankdevv) [![LinkedIn](https://skillicons.dev/icons?i=linkedin&theme=light)](https://www.linkedin.com/in/anak-agung-deva-abhita-970033378/)
+<a href="https://www.linkedin.com/in/anak-agung-deva-abhita-970033378/">
+  <img src="https://skillicons.dev/icons?i=linkedin&theme=light" width="35">
+</a>
