@@ -1,7 +1,6 @@
-## Hi, I'm 
-# Deva Abhita 
+# Hi, I'm Deva Abhita 
 
-![hai](img/Good%20Morning%20Hello%20GIF%20by%20El%20Presidente%20(1).gif)
+![hai](img/github-header-banner.png)
 
 **IT Enthusiast | Programmer | Technology Explorer**
 
