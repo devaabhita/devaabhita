@@ -1,6 +1,6 @@
 # Hi, I'm Deva Abhita 
 
-![hai](img/github-header-banner%20(2).png)
+![hai](img/github-header.png)
 
 **IT Enthusiast | Programmer | Technology Explorer**
 
