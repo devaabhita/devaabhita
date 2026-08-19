@@ -9,7 +9,7 @@ I'm an IT enthusiast with a strong interest in **programming, networking, web de
 ---
 ### Skils
 
-[![My Skills](https://skillicons.dev/icons?i=laravel,nodejs,tailwind,postgres,git,docker,vscode,kali,ai,figma&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=laravel,nodejs,tailwind,postgres,git,docker,vscode,kali,figma&theme=dark)](https://skillicons.dev)
 
 ---
 
