@@ -1,6 +1,6 @@
 # Hi, I'm Deva Abhita 
 
-![hai](img/github-header.png)
+![hai](img/new-header.png)
 
 **Learning, Building, and Exploring Technology.**
 
