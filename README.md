@@ -6,8 +6,6 @@
 
 Currently learning **web development, cybersecurity, and computer networking.** Always curious about new things, experimenting with ideas, and building projects along the way.
 
-No rush, just learning and growing.
-
 ### Things I Work With
 
 [![My Skills](https://skillicons.dev/icons?i=laravel,nodejs,tailwind,postgres,git,docker,kali,figma&theme=dark)](https://skillicons.dev)
