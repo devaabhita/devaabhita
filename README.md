@@ -2,13 +2,19 @@
 
 ![hai](img/github-header.png)
 
-**IT Enthusiast | Programmer | Technology Explorer**
+**Learning, Building, and Exploring Technology.**
 
-I'm an IT enthusiast with a strong interest in **programming, networking, web development, cybersecurity, and emerging technologies**. I enjoy learning new things, building projects, and exploring how technology works behind the scenes.
+Hey! I'm Deva.
 
-### Skils
+An IT student who enjoys building things for the web and exploring how technology works behind the scenes.
 
-[![My Skills](https://skillicons.dev/icons?i=laravel,nodejs,tailwind,postgres,git,docker,vscode,kali,figma&theme=dark)](https://skillicons.dev)
+Currently learning **web development, cybersecurity, and computer networking.** Always curious about new things, experimenting with ideas, and building projects along the way.
+
+No rush, just learning and growing.
+
+### Things I Work With
+
+[![My Skills](https://skillicons.dev/icons?i=laravel,nodejs,tailwind,postgres,git,docker,kali,figma&theme=dark)](https://skillicons.dev)
 
 ---
 
