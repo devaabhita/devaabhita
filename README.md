@@ -1,5 +1,3 @@
-# Hi, I'm Deva Abhita 
-
 ![hai](img/new-header.png)
 
 **Learning, Building, and Exploring Technology.**
