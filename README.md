@@ -4,10 +4,6 @@
 
 **Learning, Building, and Exploring Technology.**
 
-Hey! I'm Deva.
-
-An IT student who enjoys building things for the web and exploring how technology works behind the scenes.
-
 Currently learning **web development, cybersecurity, and computer networking.** Always curious about new things, experimenting with ideas, and building projects along the way.
 
 No rush, just learning and growing.
