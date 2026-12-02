@@ -1,5 +1,3 @@
-![hai](img/new-header.png)
-
 **Learning, Building, and Exploring Technology.**
 
 Currently learning **web development, cybersecurity, and computer networking.** Always curious about new things, experimenting with ideas, and building projects along the way.
